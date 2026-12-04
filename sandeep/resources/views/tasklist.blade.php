@@ -7,9 +7,10 @@
 </head>
 <body>
     <h1>My Task List</h1>
-    @foreach($tasks as $task)
-    <h3>{{$task}}</h3>
-    @endforeach
+   <ul>
+    <li>Task 1</li>
+    <li>Task 2</li>
+</ul>
     
 </body>
 </html>

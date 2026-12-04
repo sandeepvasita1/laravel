@@ -2,32 +2,49 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/welcome', function () {
-    return 'welcome sandeep';
-});
-Route::get('/tasks',function(){
-    $tasks=[
-        "learn Laravel",
-        "Create Routes",
-        "Learn Blande",
-        "Practice PHP"
-    ];
-    return $tasks;
-});
+#program 1
 Route::get('/task/{name}',function($name){
     return "Task Name:".$name;
 
 });
+#program 2
 Route::get('/task/{name}/{priority}',function($name,$priority){
     return "Task:" . $name . "Priority:" . $priority;
 
 });
+#program 3
 Route::get('/tasklist',function(){
-    $tasks=[
-        "Learn Laravel",
-        "Create Routes",
-        "Learn Blande",
-        "Practice PHP"
-    ];
-    return view('tasklist',compact('tasks'));
+   
+    return view('tasklist');
+});
+#program 4
+Route::get('/welcome/{name}',function($name)
+{
+    return view('welcomeuser',['name'=>$name]);
+
+});
+#program 5
+Route::get('/multi/{name}/{age}',function($name,$age)
+{
+    return view('multi',compact ("name","age"));
+
+});
+#program 6
+Route::get('/compact',function()
+{
+    $name="president";
+    $course ="BCA";
+    return view('compactview',compact("name","course"));
+    });
+Route::get('/with',function()
+{
+    
+    return view('withview')->with('title','laravel')
+    ->with('year',2026);
+});
+#program 7
+Route::get('/home',function()
+{
+     return view('home');
+
 });
