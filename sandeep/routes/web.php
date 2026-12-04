@@ -48,3 +48,22 @@ Route::get('/home',function()
      return view('home');
 
 });
+#program 8
+Route::get('/home8',function()
+{
+    return view('home8');
+
+});
+#program 9
+Route :: get('/tasks',function()
+{
+    $tasks =["HTMl","CSS","PHP","LARAVEL"];
+    return view('tasks',compact('tasks'));
+
+});
+#program 10
+Route ::get('/task',function()
+{
+$status = ' not completed';
+return view('task',compact('status'));
+});
