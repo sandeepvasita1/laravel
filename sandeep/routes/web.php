@@ -67,3 +67,36 @@ Route ::get('/task',function()
 $status = ' not completed';
 return view('task',compact('status'));
 });
+#program 11
+Route::get('/tasks11',function()
+{
+    $tasks11=[];
+    return view('tasks11',compact('tasks11'));
+
+});
+#program 12
+Route::get('/taskstatus',function()
+{
+    $status='completed';
+    return view('taskstatus',compact('status'));
+
+});
+#program 13
+Route::get('/sampletasks',function()
+{
+    return view('sampletasks');
+
+});
+#program 14
+Route::get('/table/{num}',function($num)
+{
+    return view('table',compact('num'));
+
+});
+#program 15
+Route::get('/factorial/{num}',function($num)
+{
+    return view('factorial',compact('num'));
+
+});
+
