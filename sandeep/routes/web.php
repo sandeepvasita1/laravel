@@ -99,3 +99,34 @@ Route::get('/factorial/{num}',function($num)
     return view('factorial',compact('num'));
 
 });
+#program 16
+Route :: get('/check/{num}',function($num)
+{
+    return view('check',compact('num'));
+
+});
+#program 17
+Route :: get('/elements',function()
+{
+    $items=['HTML','CSS','PHP','JavaScript','Laravel'];
+    return view('elements',compact('items'));
+
+});
+#program 18
+Route :: get('/home18', function()
+{
+    return view('home18');
+
+});
+#program 19
+Route :: get('/sum', function()
+{
+    return view('sum');
+
+});
+#program 20
+Route :: get('/oddeven/{num}', function($num)
+{
+    return view('oddeven', compact('num'));
+
+});
