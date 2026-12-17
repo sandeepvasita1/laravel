@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use Illuminate\Http\Request;
 
 #program 1
 Route::get('/task/{name}',function($name){
@@ -130,3 +131,38 @@ Route :: get('/oddeven/{num}', function($num)
     return view('oddeven', compact('num'));
 
 });
+
+#program 21
+Route :: get ('/operation/{op}',function($op)
+{
+    $a=10;
+    $b=5;
+
+    return view('operation',compact('op','a','b'));
+
+});
+
+#program 22
+
+Route :: get ('/color/{color}',function($color)
+{
+    return view('color',compact('color'));
+
+});
+#program 23
+
+Route :: get('/addtask',function()
+{
+    return view('addtask');
+
+});
+
+Route :: post('/showtask',function(Request $request)
+{
+    return view('showtask',[
+        'title'=>$request->input('title'),
+        'description'=>$request->input('description')
+    ]);
+
+});
+

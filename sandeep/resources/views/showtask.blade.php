@@ -1,0 +1,3 @@
+<h2>Task Details</h2>
+<p>Title:{{$title}}</p>
+<p>Description :{{$description}}</p>
